@@ -1,0 +1,21 @@
+# Personal AI Employee System - Dependencies
+
+# Google API for Gmail
+google-api-python-client>=2.0.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# YAML parsing for frontmatter
+PyYAML>=6.0
+
+# MCP server for Gmail send tools
+mcp>=1.26.0
+
+# Browser automation for LinkedIn posting
+playwright>=1.40.0
+
+# HTTP requests for Facebook Graph API
+requests>=2.28.0
+
+# Optional: Better process management on Windows
+pywin32>=305;sys_platform=='win32'

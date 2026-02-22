@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "gmail": {
+      "command": "npx",
+      "args": ["@gongrzhe/server-gmail-autoauth-mcp"]
+    },
+    "social-post": {
+      "command": "C:\\Users\\User\\Desktop\\hackathon 0\\venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\User\\Desktop\\hackathon 0\\social_mcp_server.py"]
+    },
+    "odoo-accounting": {
+      "command": "C:\\Users\\User\\Desktop\\hackathon 0\\venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\User\\Desktop\\hackathon 0\\odoo_mcp_server.py"]
+    }
+  }
+}
